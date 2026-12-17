@@ -1,0 +1,38 @@
+﻿KERN — записи клавиатур
+Фрагменты переведены в моно WAV, обрезаны по таймкодам и выровнены по уровню.
+
+CHERRY MX Red / Brown / Blue с PBT-кейкапами (не MX2A).
+MechVibes, Hai Nguyen, MIT. Архив WayVibes:
+https://github.com/abhisheksoni27/wayvibes/tree/d0022cb4e8f6d026edac0fcf60ae12aa6a2ce6dc/packs
+https://github.com/abhisheksoni27/wayvibes/blob/master/CREDITS.md
+
+Keychron Q1 x Gateron Milky Yellow — radon !!
+https://mechvibes.com/sound-packs/keychron-q1-x-gateron-milky-yellow
+https://youtu.be/7aQsR9ihrts
+CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
+
+Keychron K2 HE — Gateron Double-Rail Magnetic Nebula
+Adi Vaknin, MIT
+https://mechvibes.com/sound-packs/keychron-k2-he
+
+MIT License
+Copyright (c) Hai Nguyen (MechVibes)
+Copyright (c) Adi Vaknin (Keychron K2 HE)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
