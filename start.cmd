@@ -1,5 +1,6 @@
 @echo off
 setlocal
+
 cd /d "%~dp0" || exit /b 1
 if exist "%ProgramFiles%\nodejs\npm.cmd" set "PATH=%ProgramFiles%\nodejs;%PATH%"
 if exist "node_modules\vite\bin\vite.js" (
