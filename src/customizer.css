@@ -1,0 +1,51 @@
+.under-stage p + p { margin-top: 5px; }
+.color-control { clear: both; display: flex; align-items: center; flex-wrap: wrap; gap: 8px 12px; }
+.color-control label { display: flex; align-items: center; gap: 8px; font-size: 12px; }
+.color-control input { width: 42px; height: 36px; padding: 3px; border: 1px solid #cdd2dc; border-radius: 7px; background: #fff; cursor: pointer; }
+.color-control output { font: 12px ui-monospace, Consolas, monospace; color: #46536b; }
+.color-control button { min-height: 32px; padding: 3px 9px; font-size: 11px; }
+.key-colors { margin-top: 12px; }
+.key-colors summary { color: #06c; font-size: 12px; cursor: pointer; padding: 7px 0; }
+.key-colors summary span { margin-left: 4px; color: #61616a; }
+.key-colors .color-control { margin: 10px 0; }
+.key-grid-scroll { overflow-x: auto; padding: 2px 0 8px; }
+.key-grid { display: grid; padding: 6px; border-radius: 8px; }
+.key-grid button { margin: 1px; padding: 0 1px; border: 1px solid #0003; border-radius: 4px; min-width: 0; min-height: 0; overflow: hidden; font-size: 9px; white-space: nowrap; }
+.key-grid button[aria-pressed='true'] { outline: 2px solid #0071e3; outline-offset: 0; z-index: 1; }
+.key-grid button:focus-visible { outline: 2px solid #0071e3; outline-offset: 1px; z-index: 2; }
+.module-options { clear: both; display: grid; gap: 8px; }
+.module-options label { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 10px; align-items: start; padding: 12px; border: 1px solid #d6d9e1; border-radius: 9px; cursor: pointer; font-size: 12px; }
+.module-options label:has(input:checked) { border-color: #0071e3; background: #e8effc; }
+.module-options input { margin: 2px 0 0; accent-color: #0071e3; }
+.module-options small { display: block; margin-top: 3px; color: #525762; }
+.module-options label > span:last-child { color: #0059ba; white-space: nowrap; }
+.price > small { font-size: 11px; }
+.bill small.unit-price { display: block; margin-top: 3px; }
+.print-editor { margin-top: 12px; }
+.print-actions { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+.print-actions button { min-height: 36px; padding: 7px 12px; font-size: 12px; }
+.print-actions button:first-child:not(.primary) { color: #06c; border-color: #9ab9de; }
+.print-editor canvas { display: block; width: 100%; margin-top: 10px; background: #838b98; cursor: pointer; border-radius: 5px; }
+.print-editor [role=alert] { font-size: 12px; color: #a12621; }
+.preview-wave { animation: preview-hue 8s linear infinite; }
+@keyframes preview-hue { to { filter: hue-rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .preview-wave { animation: none; } }
+
+.theme-toggle,.listen button{font-size:12px;min-height:34px;padding:7px 12px;border-radius:20px}
+.listen,.listen label{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:12px}
+.listen{margin-top:12px;gap:14px}
+.listen input{accent-color:#0071e3;margin:0}
+.art-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.art-list button{font-size:12px;padding:4px 4px 7px}
+.art-list img{width:100%;display:block;border-radius:6px;margin-bottom:5px}
+@media(max-width:850px){header .nav-cta{display:none}}
+html.dark{color-scheme:dark;--muted:#b6bdcc;--blue:#85bdff}
+html.dark,html.dark body,.dark .stage,.dark .fallback{background:#191c22;color:#f3f5fa}
+.dark :is(header,.panel,.panel-title,fieldset,.choices button,.switch-list button,.feature-strip,.summary,.bill>div,.full-spec dl div,.module-options label,button,footer){border-color:#404653}
+.dark :is(nav,.eyebrow,.intro-bottom p,h1 em,.stage-top,.stage-note,.live,.tiny,.under-stage p,.feature-strip span,.visual-help,.panel-title>span,legend>span,.hint,.swatches button,.switch-list small,.compatibility,.price small,.section-title p,.summary p,.preset-caption small,.preset-caption>span:last-child,.bill small,.full-spec dt,.about p,.about>span:last-child,footer,.modal p,.color-control output,.key-colors summary span,.module-options small,.loading){color:var(--muted)}
+.dark :is(.nav-cta,nav a:first-child,.inspect,.text-button,.full-spec summary,.key-colors summary,.module-options label>span:last-child,.print-actions button:first-child:not(.primary)){color:var(--blue)}
+.dark :is(.price strong,.about .brand,.swatches button.selected,.preset-caption,.panel,.under-stage,.feature-strip,.bill){color:#f3f5fa}
+.dark :is(.modal,.about,.view-tools button,.color-control input,.preset,.theme-toggle){background:#252a34!important;color:#f3f5fa}
+.dark button:not(.primary):not(.selected):hover{background-color:#323947}
+.dark :is(.choices button.selected,.switch-list button.selected,.locked-choice,.inspect.active,.module-options label:has(input:checked)){background:#183658;color:#c5e1ff;border-color:#629fe9}
+.dark .print-editor [role=alert]{color:#ffaaaa}
